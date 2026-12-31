@@ -17,4 +17,6 @@ I made this website using HTML, CSS and JavaScript. This is a simple project mad
 - Simple and user-friendly design.
 - Easy navigation.
 
-**Note:** This project was made without using AI. All the coding was done by me.
+**AI Declaration:**
+
+No AI tools were used in the development or coding of this project. The website was entirely coded by me using HTML, CSS, and JavaScript. All the features and designs were implemented by me without using AI-generated code.
